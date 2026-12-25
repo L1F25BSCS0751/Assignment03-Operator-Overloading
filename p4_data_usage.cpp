@@ -1,3 +1,10 @@
+
+// Error: no match for 'operator<<'
+
+// Reason: operator<< must be a friend and not a member of Data because
+// the left operand is cout (ostream), not an object of Data. A friend
+// function can access the private members of Data.
+
 #include <iostream>
 #include <fstream>
 using namespace std;
