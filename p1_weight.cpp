@@ -5,7 +5,7 @@
 // cout (ostream object) is on the left side of <<, not the Weight object.
 // Friend allows it to access the private members of Weight.
 
-#include <iostream>
+#include <iostream> 
 using namespace std;
 
 class Weight {
