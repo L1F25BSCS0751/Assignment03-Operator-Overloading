@@ -1,6 +1,6 @@
 // Answer 1: Ali and Hamza have different names, but their runs are
 // equal (85). Therefore, A == B returns Yes.
-
+ 
 // Answer 2: operator!= is written using return !(*this == p);
 // It returns the opposite result of operator==.
 
